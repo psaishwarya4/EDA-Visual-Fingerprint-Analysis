@@ -1,0 +1,5 @@
+Metric,Score_Percent
+Test Accuracy,58.291457286432156
+Cross-Validation Macro F1,56.322469675881614
+Test Macro F1,58.00950808022587
+Test Weighted F1,58.01784281338711

@@ -1,0 +1,19 @@
+{
+    "Project Title": "Visual Fingerprint Analysis of Everyday Objects Using Image Processing and EDA",
+    "Dataset Images": 12935,
+    "Object Categories": 5,
+    "Visual Features": 8,
+    "PCA Variance Explained": "80.44%",
+    "Baseline Random Forest Accuracy": "55.97%",
+    "Eight-Feature Random Forest Accuracy": "57.29%",
+    "Final Test Accuracy": "58.29%",
+    "Cross-Validation Macro F1": "56.32%",
+    "Algorithm": "Random Forest Classifier",
+    "Best Model Parameters": {
+        "n_estimators": 300,
+        "min_samples_split": 5,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "max_depth": 30
+    }
+}
