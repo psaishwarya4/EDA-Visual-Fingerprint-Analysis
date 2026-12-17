@@ -76,6 +76,23 @@ A Random Forest Classifier was used to classify the objects based on their extra
 Model tuning was performed to improve classification performance.
 
 ### Final Model Results
+## Image Prediction
+
+The project includes an image prediction program using the trained Random Forest classifier.
+
+- Accepts an input image.
+- Extracts visual features.
+- Predicts the object category.
+- Displays model scores for all five categories.
+
+Supported categories:
+1. Mobile
+2. Book
+3. Bottle
+4. Cup
+5. Bag
+
+Prediction script: `src/predict_image.py`
 
 - Number of Images: 12,935
 - Number of Categories: 5
