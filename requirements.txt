@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+scikit-learn==1.9.0
+scipy
+statsmodels
+joblib
